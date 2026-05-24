@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url('./imagem\ de\ fundo.jpeg');
+    background-size: cover;
+    box-sizing: border-box;
+    list-style: none;
+    color: aliceblue;
+}
+
+span {
+    color: #c28b52
+}
+a {
+    text-decoration: none;
+}
+
+header {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 25px;
+    padding-left: 20px;
+}
+
+.logo {
+    width: 250px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo-img {
+    width: 40%; 
+    height: auto;
+}
+
+.logo-text {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1rem;
+}
+
+.main-container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    padding: 20px 0;
+}
+
+h2 {
+   font-family: 'Oswald', sans-serif; 
+   margin-bottom: 20px;
+   color: aliceblue;
+   font-weight: 300;
+}
+
+.main-content {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.cards {
+    width: 300px;
+    height: 470px;
+    background-position: center;
+    background-size: cover;
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+    display: flex;
+    align-items: flex-end;
+}
+
+.cards:hover {
+    transform: scale(1.02);
+}
+  
+.character-image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.character-name-bg {
+   width: 100%;
+   height: 30px;
+   background-color: rgba(0,0,0,0.5);
+   display:flex;
+   align-items: center;
+   justify-content: center;
+   border-radius: 10px;
+   position: absolute;
+   bottom: 0;
+}
+
+.character-name {
+    font-family: 'Oswald', sans-serif;
+    color:#c28b52;
+    font-size: 1rem;
+    letter-spacing: 1px;
+}
+
+.buttons {
+    width: 60%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+button {
+    min-width: 120px;
+    height: 42px;
+    background-color: #c28b52;
+    color: aliceblue;
+    font-size: 15px;
+    font-weight: 700;
+    border-radius: 6px;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background-color: #c28b52;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+footer {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 10px;
+    margin: 40px 0 20px 0;
+}
+
+.footer-logo {
+    font-family: 'Oswaldo', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.copyrigth {
+    font-weight: 500;
+}
+
+#modal {
+    display: none;
+    position: fixed;   /* 👈 ESSENCIAL */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;     /* fica por cima de tudo */
+}
+
+#modal-content {
+    padding: 20px;
+    border-radius: 12px;
+    max-width: 400px;
+    width: 90%;
+}
+
+.modal-card {
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.modal-character {
+    width: 100%;
+    height: auto;
+    background-color: black;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    color: white;
+}
+
+.character-face {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #c28b52;
+    margin-bottom: 20px;
+}
+
+.character-info {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+
+.character-details {
+    width: 100%;
+    text-align: left;
+    margin-top: 10px;
+}
+
+.cretors {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.cretor-card {
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    background: #1f1f1f;
+    color: white;
+    text-align: center;
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="google" content="notranslate">
+    <title>Reacher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+     <a>
+        <div class="logo">
+            <img src="logo.jpeg" alt="logo" class="logo-img"/>
+            <span class="logo-text"> C H A R A C T E R E S</span>
+        </div>
+     </a>
+  </header>
+
+   <div class="main-container">
+        <h2>Conheça todos os personagens da Série Reacher</h2>
+        <div class="main-content" id="main-content"></div>
+
+       <div class="modal" id="modal" onclick="hideModal()">
+            <div class="modal-content" id="modal-content">
+                <span id="close">&times;</span>
+
+                <h2 id="modal-name"></h2>
+                <p id="modal-info"></p>
+            </div>
+       </div>
+
+      <div class="buttons">
+        <button id="back-button" disabled>Anterior</button>
+        <button id="next-button" disabled>Próxima</button>
+      </div>
+
+   </div>
+
+    <footer>
+        <p class="footer-logo">Reacher Characters</p>
+        <p class="copyright">
+            Desenvolvido por &copy; Maria Yasmim |
+        </p>
+    </footer>
+
+    <script src="./script.js"></script>
+</body>
+</html>
