@@ -225,14 +225,15 @@ footer {
     margin-top: 10px;
 }
 
-.cretors {
+.creators {
     display: flex;
-    justify-content: center;
+    justify-content: center; /* horizontal */
+    align-items: center;     /* vertical */
     gap: 20px;
     flex-wrap: wrap;
 }
 
-.cretor-card {
+.creator-card {
     width: 250px;
     padding: 20px;
     border-radius: 12px;
