@@ -1,8 +1,8 @@
 const characters = [
     {
         name: "Jack Reacher",
-        image: "./jack-reacher.jpeg",
-        face: "./jack-reacher.jpeg",
+        image: "images/jack-reacher.jpeg",
+        face: "images/jack-reacher.jpeg",
         height: "1.91m",
         weight: "113kg",
         eyeColor: "Azuis",
@@ -15,8 +15,8 @@ const characters = [
 
     {
         name: "Roscoe Conklin",
-        image: "./roscoe-conklin.jpeg",
-        face: "./roscoe-conklin.jpeg",
+        image: "images/roscoe-conklin.jpeg",
+        face: "images/roscoe-conklin.jpeg",
         height:"1.65m",
         eyeColor:"Azul",
         occupation: "Policial de Margrave",
@@ -27,8 +27,8 @@ const characters = [
         
     {
         name: "Oscar Finlay",
-        image: "./oscar-finlay.jpeg",
-        face: "./oscar-finlay.jpeg",
+        image: "images/oscar-finlay.jpeg",
+        face: "images/oscar-finlay.jpeg",
         height:"1.72m",
         eyeColor:"Castanho",
         occupation: "Detetive",
@@ -39,8 +39,8 @@ const characters = [
 
     {
         name: "KJ Kliner",
-        image: "./kj-kliner.jpeg",
-        face: "./kj-kliner.jpeg",
+        image: "images/kj-kliner.jpeg",
+        face: "images/kj-kliner.jpeg",
         height: "1.82m",
         eyeColor: "Castanho",
         occupation: "Empresário criminoso",
@@ -51,8 +51,8 @@ const characters = [
 
     {
         name: "Joe Reacher",
-        image: "./joe-reacher.jpeg",
-        face: "./joe-reacher.jpeg",
+        image: "images/joe-reacher.jpeg",
+        face: "images/joe-reacher.jpeg",
         height:"1.85m",
         eyeColor:"Azul",
         occupation: "Agente do governo",
@@ -62,8 +62,8 @@ const characters = [
 
     {
         name: "Jasper",
-        image: "./jasper.jpeg",
-        face: "./jasper.jpeg",
+        image: "images/jasper.jpeg",
+        face: "images/jasper.jpeg",
         eyeColor:"Castanho",
         occupation: "Policial local",
         personality: "Nervoso e inseguro",
@@ -72,8 +72,8 @@ const characters = [
 
     {
         name: "Picard",
-        image: "./picard.jpeg",
-        face: "./picard.jpeg",
+        image: "images/picard.jpeg",
+        face: "images/picard.jpeg",
         eyeColor:"Castanho",
         occupation: "Detetive de Nova York",
         personality: "Misterioso e manipulador",
@@ -82,8 +82,8 @@ const characters = [
 
     {
         name: "Chapman Duke",
-        image: "./chapman-duke.jpeg",
-        face: "./chapman-duke.jpeg",
+        image: "images/chapman-duke.jpeg",
+        face: "images/chapman-duke.jpeg",
         occupation: "Morador local / envolvido em investigação",
         personality: "Discreto e desconfiado",
         relationship: "Personagem secundário ligado ao caso"
@@ -91,8 +91,8 @@ const characters = [
 
     {
         name: "Charlie Hubble",
-        image: "./charlie-hubble.jpeg",
-        face: "./charlie-hubble.jpeg",
+        image: "images/charlie-hubble.jpeg",
+        face: "images/charlie-hubble.jpeg",
         occupation: "Civil envolvido em investigação de corrupção",
         personality: "Nervoso e facilmente pressionado",
         relationship: "Ligado diretamente ao caso central da temporada"
@@ -100,8 +100,8 @@ const characters = [
 
     {
         name: "Chef Morrison",
-        image: "./chef-morrison.jpeg",
-        face: "./chef-morrison.jpeg",
+        image: "images/chef-morrison.jpeg",
+        face: "images/chef-morrison.jpeg",
         occupation: "Chef de policia",
         personality: "Reservado e observador",
         relationship: "Ligaddo diretamnte ao caso central da temporada"
@@ -109,8 +109,8 @@ const characters = [
 
     {
         name: "Hubble",
-        image: "./hubble.jpeg",
-        face: "./hubble.jpeg",
+        image: "images/hubble.jpeg",
+        face: "images/hubble.jpeg",
         occupation: "Executivo financeiro/empresário",
         personality: "Ambicioso, assustado e intável sob pressão",
         relationship: "Figura central em esquema de corrupção"
@@ -118,8 +118,8 @@ const characters = [
 
     {
         name: "Hortense Fields",
-        image: "./hortense-fields.jpeg",
-        face: "./hortense-fields.jpeg",
+        image: "images/hortense-fields.jpeg",
+        face: "images/hortense-fields.jpeg",
         occupation: "Civil/testemunha",
         personality: "Cautelosa e colaborativa",
         relationship: "Testemunha do caso investigado"
@@ -127,8 +127,8 @@ const characters = [
 
     {
         name: "Molly Beth",
-        image: "./molly-beth.jpeg",
-        face: "./molly-beth.jpeg",
+        image: "images/molly-beth.jpeg",
+        face: "images/molly-beth.jpeg",
         occupation: "Civil",
         personality: "Calma e emocional",
         relationship: "Personagem secundário da investigação"
@@ -136,8 +136,8 @@ const characters = [
 
     {
         name: "Russo",
-        image: "./russo.jpeg",
-        face: "./russo.jpeg",
+        image: "images/russo.jpeg",
+        face: "images/russo.jpeg",
         occupation: "Policial/agente de campo",
         personality: "Direto e agressivo",
         relationship: "Trabalha em investigações paraalelas"
@@ -145,8 +145,8 @@ const characters = [
 
     {
         name: "Senator Lavoy",
-        image: "./senator-lavoy.jpeg",
-        face: "./senator-lavoy.jpeg",
+        image: "images/senator-lavoy.jpeg",
+        face: "images/senator-lavoy.jpeg",
         occupation: "Senador (político)",
         personality: "Influente e estrtégico",
         relationship: "Ligado a corrupção polític da trama"
@@ -154,8 +154,8 @@ const characters = [
 
     {
         name: "Spivey",
-        image: "./spivey.jpeg",
-        face: "./spivey.jpeg",
+        image: "images/spivey.jpeg",
+        face: "images/spivey.jpeg",
         occupation: "Agente de segurança", 
         personality: "Obediente e agressivo",
         relationship: "Ligado ao sistema de corrupção"
@@ -163,8 +163,8 @@ const characters = [
 
     {
         name: "Sr Kliner",
-        image: "./sr-kliner.jpeg",
-        face: ".sr-kliner.jpeg",
+        image: "images/sr-kliner.jpeg",
+        face: "images/sr-kliner.jpeg",
         occupation: "Empresário criminoso",
         personality: "Frio, controlador e poderoso",
         relationship: "Pai de KJ Kliner"
@@ -172,8 +172,8 @@ const characters = [
 
     {
         name: "Steve Elliot",
-        image: "./steven-elliot.jpeg",
-        face: "./steven-elliot.jpeg",
+        image: "images/steven-elliot.jpeg",
+        face: "images/steven-elliot.jpeg",
         occupation: "Investigador / agente",
         personality: "Metódico e profissional",
         relationship: "Envolvido em investigações secundárias"
@@ -182,8 +182,8 @@ const characters = [
 
     {
         name: "Stevenson",
-        image: "./stevenson.jpeg",
-        face: "./stevenson.jpeg",
+        image: "images/stevenson.jpeg",
+        face: "images/stevenson.jpeg",
         occupation: "Militar / agente de segurança",
         personality: "Rígido e disciplinado",
         relationship: "Parte de operações de segurança"
@@ -191,8 +191,8 @@ const characters = [
 
     {
         name: "Teale",
-        image: "./teale.jpeg",
-        face: "./teale.jpeg",
+        image: "images/teale.jpeg",
+        face: "images/teale.jpeg",
         occupation: "Investigador / agente governamental",
         personality: "Frio e obediente ao sistema",
         relationship: "Parte da estrutura investigativa oficial"
@@ -200,8 +200,8 @@ const characters = [
 
     {
         name: "Tony Swan",
-        image: "./tony-swan.jpeg",
-        face: "./tony-swan.jpeg",
+        image: "images/tony-swan.jpeg",
+        face: "images/tony-swan.jpeg",
         occupation: "Ex-militar / investigador",
         personality: "Leal e experiente",
         relationship: "Ligado ao passado militar da equipe"
@@ -210,8 +210,8 @@ const characters = [
 
     {
         name: "Frances Neagley",
-        image: "./frances-neagley.jpeg",
-        face: "./frances-neagley.jpeg",
+        image: "images/frances-neagley.jpeg",
+        face: "images/frances-neagley.jpeg",
         occupation: "Ex-militar / Investigadora",
         personality: "Leal, fria e altamente eficiente",
         relationship: "Aliada de Reacher",
@@ -220,8 +220,8 @@ const characters = [
 
     {
         name: "Karla Dixon",
-        image: "./karla-dixon.jpeg",
-        face: "./karla-dixon.jpeg",
+        image: "images/karla-dixon.jpeg",
+        face: "images/karla-dixon.jpeg",
         height:"1.70m",
         eyeColor:"Azul",
         occupation: "Especialista financeira",
@@ -231,8 +231,8 @@ const characters = [
 
     {
         name: "David O'Donnell",
-        image: "./david-odonnell.jpeg",
-        face: "./david-odonnell.jpeg",
+        image: "images/david-odonnell.jpeg",
+        face: "images/david-odonnell.jpeg",
         height:"1.80m",
         eyeColor:"Castanho",
         occupation: "Ex-investigador militar",
@@ -243,8 +243,8 @@ const characters = [
 
     {
         name: "Shane Langston",
-        image: "./shane-langston.jpeg",
-        face: "./shane-langston.jpeg",
+        image: "images/shane-langston.jpeg",
+        face: "images/shane-langston.jpeg",
         height:"1.82m",
         eyeColor:"Azul",
         occupation: "Segurança privada corrupta",
@@ -254,8 +254,8 @@ const characters = [
 
     {
         name: "A.M",
-        image: "./a-m.jpeg",
-        face: "./a-m.jpeg",
+        image: "images/a-m.jpeg",
+        face: "images/a-m.jpeg",
         eyeColor:"Castanho",
         occupation: "Mercenário internacional",
         personality: "Frio e calculista",
@@ -263,8 +263,8 @@ const characters = [
 
     {
         name: "Calvin Franz",
-        image: "./calvin-franz.jpeg",
-        face: "./calvin-franz.jpeg",
+        image: "images/calvin-franz.jpeg",
+        face: "images/calvin-franz.jpeg",
         occupation: "Ex-militar da 110 unidade",
         personality: "Leal e confiável",
         relationship: "Antigo parceiro de Reacher",
@@ -272,8 +272,8 @@ const characters = [
 
     {
         name: "Susan Duffy",
-        image: "./susan-duffy.jpeg",
-        face: "./susn-duffy.jpeg",
+        image: "images/susan-duffy.jpeg",
+        face: "images/susan-duffy.jpeg",
         height:"1.70m",
         eyeColor:"Azul",
         occupation: "Agente federal",
@@ -282,8 +282,8 @@ const characters = [
 
     {
         name: "Paulie",
-        image: "./paulie.jpeg",
-        face: "./paulie.jpeg",
+        image: "images/paulie.jpeg",
+        face: "images/paulie.jpeg",
         height:"2.18m",
         eyeColor:"Azul",
         occupation: "Guarda-costas",
@@ -292,8 +292,8 @@ const characters = [
 
     {
         name: "Zachary Beck",
-        image: "./zachary-beck.jpeg",
-        face: "./zachary-beck.jpeg",
+        image: "images/zachary-beck.jpeg",
+        face: "images/zachary-beck.jpeg",
         height:"1.88m",
         eyeColor:"Castanho",
         occupation: "Empresário",
@@ -303,8 +303,8 @@ const characters = [
 
     {
         name: "Richard Beck",
-        image: "./richard-beck.jpeg",
-        face: "./richard-beck.jpeg",
+        image: "images/richard-beck.jpeg",
+        face: "images/richard-beck.jpeg",
         eyeColor:"Castanho",
         occupation: "Estudante",
         personality: "Tímido e inteligente",
@@ -313,8 +313,8 @@ const characters = [
 
     {
         name: "Xavier Quinn",
-        image: "./xavier-quinn.jpeg",
-        face: "./xavier-quinn.jpeg",
+        image: "images/xavier-quinn.jpeg",
+        face: "images/xavier-quinn.jpeg",
         height:"1.78m",
         eyeColor:"Castanho",
         occupation: "Ex-militar corrupto",
@@ -328,7 +328,7 @@ const creators = [
 
     {
         name: "Diretor Nick Santora",
-        image: "./diretor-nick-santora.jpeg",
+        image: "images/diretor-nick-santora.jpeg",
         occupation: "Showrunner / Produtor",
         personality: "Criativo, focado em ação e narrativa intensa",
         relationship: "Responsável pela adaptação da série Reacher",
@@ -337,7 +337,7 @@ const creators = [
 
     {
         name: "Escritor Lee Child",
-        image: "./escritor-lee-child.jpeg",
+        image: "images/escritor-lee-child.jpeg",
         occupation: "Escritor",
         personality: "Detalhista e focado em suspense investigativo",
         relationship: "Criador de Jack Reacher",
